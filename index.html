@@ -12,77 +12,90 @@
 </head>
 
 <body>
+    <!--Используем семантические теги header, nav, main, section, footer. 
+    Подключаем CSS-файл и Google-шрифт. Пункт меню «Контакты» — якорная ссылка
+    на футер. Для доступности добавляем aria-label к навигации.-->
     <header id="top" class="site-header">
-        <h1>Бизнес-ланчи с доставкой</h1>
-        <nav aria-label="Основная навигация">
-            <a href="index.html">Главная</a>
-            <a href="menu.html">Меню</a>
-            <a href="order.html">Заказать</a>
-            <a href="#c">Контакты</a>
-        </nav>
+        <div class="wrapper">
+            <h1>Food Construct</h1>
+            <nav aria-label="Основная навигация">
+                <a href="index.html">Главная</a>
+                <a href="menu.html">Меню</a>
+                <a href="order.html">Заказать</a>
+                <a href="#c">Контакты</a>
+            </nav>
+        </div>
     </header>
     <main>
         <section class="about" aria-labelledby="about-title">
-            <h2 id="about-title">О компании</h2>
-            <img src="img/lunch.jpg" alt="Аппетитный бизнес-ланч в контейнере" width="480" height="320">
-            <p>Мы готовим и доставляем бизнес-ланчи по Москве с 2015 года. Свежие продукты,
-                сбалансированное меню и доставка к офису за 30 минут — наша ежедневная забота о вашем обеде.</p>
+            <div class="wrapper">
+                <img src="img/lunch.jpg" alt="Аппетитный бизнес-ланч в контейнере">
+                <h2 id="about-title">О нас</h2>
+                <p>Мы готовим и доставляем бизнес-ланчи по Москве с 2015 года. Свежие продукты,
+                    сбалансированное меню и доставка к офису за 30 минут — наша ежедневная забота о вашем обеде.</p>
+            </div>
         </section>
         <section class="advantages" aria-labelledby="adv-title">
-            <h2 id="adv-title">Наши преимущества</h2>
-            <ul>
-                <li>Доставка за 30 минут по Москве</li>
-                <li>Свежие продукты и ежедневное обновление меню</li>
-                <li>Индивидуальный расчёт для офисов от 5 человек</li>
-            </ul>
+            <div class="wrapper">
+                <h2 id="adv-title">Наши преимущества</h2>
+                <ul>
+                    <li>Доставка за 30 минут по Москве</li>
+                    <li>Свежие продукты и ежедневное обновление меню</li>
+                    <li>Индивидуальный расчёт для офисов от 5 человек</li>
+                </ul>
+            </div>
         </section>
         <section class="popular" aria-labelledby="popular-title">
-            <h2 id="popular-title">Самые популярные блюда</h2>
-            <table>
-                <caption>Хиты заказов за последний месяц</caption>
-                <thead>
-                    <tr>
-                        <th scope="col">Блюдо</th>
-                        <th scope="col">Описание</th>
-                        <th scope="col">Цена, ₽</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Борщ с говядиной</td>
-                        <td>Суп с говядиной, свёклой и сметаной</td>
-                        <td>320</td>
-                    </tr>
-                    <tr>
-                        <td>Куриная грудка на гриле</td>
-                        <td>С овощами и соусом песто</td>
-                        <td>390</td>
-                    </tr>
-                    <tr>
-                        <td>Паста карбонара</td>
-                        <td>С беконом и сыром пармезан</td>
-                        <td>410</td>
-                    </tr>
-                    <tr>
-                        <td>Греческий салат</td>
-                        <td>С фетой, оливками и огурцами</td>
-                        <td>280</td>
-                    </tr>
-                    <tr>
-                        <td>Ризотто с грибами</td>
-                        <td>С шампиньонами и пармезаном</td>
-                        <td>360</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+            <div class="wrapper">
 
+                <h2 id="popular-title">Самые популярные блюда</h2>
+                <table>
+                    <caption>Хиты заказов за последний месяц</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Блюдо</th>
+                            <th scope="col">Описание</th>
+                            <th scope="col">Цена, ₽</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Борщ с говядиной</td>
+                            <td>Суп с говядиной, свёклой и сметаной</td>
+                            <td>320</td>
+                        </tr>
+                        <tr>
+                            <td>Куриная грудка на гриле</td>
+                            <td>С овощами и соусом песто</td>
+                            <td>390</td>
+                        </tr>
+                        <tr>
+                            <td>Паста карбонара</td>
+                            <td>С беконом и сыром пармезан</td>
+                            <td>410</td>
+                        </tr>
+                        <tr>
+                            <td>Греческий салат</td>
+                            <td>С фетой, оливками и огурцами</td>
+                            <td>280</td>
+                        </tr>
+                        <tr>
+                            <td>Ризотто с грибами</td>
+                            <td>С шампиньонами и пармезаном</td>
+                            <td>360</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
     </main>
     <footer id="contacts" aria-label="Контакты">
-        <p>Телефон: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
-        <p>Email: <a href="mailto:info@lunch-delivery.ru">info@lunch-delivery.ru</a></p>
-        <p>Москва, ул. Пресненская набережная, 10</p>
-        <p><a href="#top">Наверх ↑</a></p>
+        <div class="wrapper">
+            <p>Телефон: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+            <p>Email: <a href="mailto:info@lunch-delivery.ru">info@lunch-delivery.ru</a></p>
+            <p>Москва, ул. Пресненская набережная, 10</p>
+            <p><a href="#top">Наверх ↑</a></p>
+        </div>
     </footer>
 </body>
 

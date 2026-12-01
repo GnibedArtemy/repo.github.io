@@ -1,0 +1,154 @@
+/* Подключение шрифта и базовые стили */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 16px;
+  color: #1a1a1a;
+  line-height: 1.6;
+  background-color: #fafafa;
+}
+
+/* Стилизация шапки и навигации */
+
+.site-header h1 {
+  margin: 24px 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #b34700;
+}
+
+.site-header nav {
+  padding: 8px 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.site-header nav a {
+  text-decoration: none;
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333333;
+  transition: color 0.2s ease;
+}
+
+/* Доступность: :focus-visible даёт видимый фокус 
+для клавиатурной навигации — обязательное требование. */
+.site-header nav a:hover,
+.site-header nav a:focus-visible {
+  color: #b34700;
+}
+
+/* назначение контейнера */
+.wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Стилизация секций, заголовков и текста */
+
+section h2 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #222222;
+}
+
+section p {
+  font-size: 1rem;
+  color: #444444;
+}
+
+/* Стилизация изображения */
+.about img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  display: block;
+  margin: 16px 0;
+  border-radius: 8px;
+}
+
+/* Стилизация маркированного списка преимуществ */
+.advantages ul {
+  margin: 0;
+  padding-left: 24px;
+}
+
+.advantages li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  color: #333333;
+}
+
+.advantages li::marker {
+  color: #b34700;
+  font-size: 1.1em;
+}
+
+/* Стилизация таблицы */
+.popular table {
+  max-width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.popular caption {
+  caption-side: top;
+  text-align: left;
+  padding: 8px 0;
+  font-weight: 500;
+  color: #555555;
+}
+
+.popular th,
+.popular td {
+  padding: 10px 12px;
+  border: 1px solid black;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.popular th {
+  color: #222222;
+  font-weight: 700;
+}
+
+/* Стилизация футера */
+footer {
+  background-color: black;
+  color: white;
+  padding: 24px 32px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  font-family: "Roboto", Arial, sans-serif;
+  font-size: 0.95rem;
+  border-bottom: 1px solid transparent;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+footer a:hover,
+footer a:focus-visible {
+  color: #ffcc80;
+  border-bottom-color: #ffcc80;
+}
