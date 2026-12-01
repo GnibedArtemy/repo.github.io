@@ -4,91 +4,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Web-technologies</title>
+    <title>Бизнес-ланчи с доставкой — Главная</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
 </head>
 
-<style>
-    body {
-        font-size: 16px;
-        font-family: Arial, Helvetica, sans-serif;
-        max-width: 980px;
-        margin: 0 auto;
-        min-height: 100vh;
-        display: flex;
-        flex-direction: column;
-        padding: 20px;
-    }
-
-    a.button:link {
-        text-align: center;
-        padding: 16px;
-        background-color: rgb(214, 109, 22);
-        text-decoration: none;
-        border-radius: 8px;
-        color: white;
-    }
-
-    a.button:visited {
-        background-color: green;
-        color: white;
-    }
-
-    a.button:hover {
-        background-color: red;
-        box-shadow: 0 2px 4px black;
-        transition-duration: 0.3s;
-    }
-
-    a.button:focus {
-        background-color: blue;
-        box-shadow: 0 2px 4px black;
-    }
-
-    a.button:active {
-        background-color: #1f92b5;
-    }
-
-    ul {
-        padding-left: 0;
-        list-style: none;
-    }
-
-    li {
-        display: grid;
-    }
-
-    .container {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-        gap: 20px;
-    }
-
-    footer {
-        margin-top: auto;
-    }
-</style>
-
 <body>
-    <header>
-        <h1>Основы веб-технологий</h1>
+    <header id="top" class="site-header">
+        <h1>Бизнес-ланчи с доставкой</h1>
+        <nav aria-label="Основная навигация">
+            <a href="index.html">Главная</a>
+            <a href="menu.html">Меню</a>
+            <a href="order.html">Заказать</a>
+            <a href="#c">Контакты</a>
+        </nav>
     </header>
     <main>
-        <h2>Список лабораторных работ</h2>
-        <ul class="container">
-            <li><a class="button" href="#">Лабораторная работа №1</a></li>
-            <li><a class="button" href="#">Лабораторная работа №2</a></li>
-            <li><a class="button" href="#">Лабораторная работа №3</a></li>
-            <li><a class="button" href="#">Лабораторная работа №4</a></li>
-            <li><a class="button" href="#">Лабораторная работа №5</a></li>
-            <li><a class="button" href="#">Лабораторная работа №6</a></li>
-            <li><a class="button" href="#">Лабораторная работа №7</a></li>
-            <li><a class="button" href="#">Лабораторная работа №8</a></li>
-            <li><a class="button" href="#">Лабораторная работа №9</a></li>
-            <li><a class="button" href="#">Лабораторная работа №10</a></li>
-        </ul>
+        <section class="about" aria-labelledby="about-title">
+            <h2 id="about-title">О компании</h2>
+            <img src="img/lunch.jpg" alt="Аппетитный бизнес-ланч в контейнере" width="480" height="320">
+            <p>Мы готовим и доставляем бизнес-ланчи по Москве с 2015 года. Свежие продукты,
+                сбалансированное меню и доставка к офису за 30 минут — наша ежедневная забота о вашем обеде.</p>
+        </section>
+        <section class="advantages" aria-labelledby="adv-title">
+            <h2 id="adv-title">Наши преимущества</h2>
+            <ul>
+                <li>Доставка за 30 минут по Москве</li>
+                <li>Свежие продукты и ежедневное обновление меню</li>
+                <li>Индивидуальный расчёт для офисов от 5 человек</li>
+            </ul>
+        </section>
+        <section class="popular" aria-labelledby="popular-title">
+            <h2 id="popular-title">Самые популярные блюда</h2>
+            <table>
+                <caption>Хиты заказов за последний месяц</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Блюдо</th>
+                        <th scope="col">Описание</th>
+                        <th scope="col">Цена, ₽</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Борщ с говядиной</td>
+                        <td>Суп с говядиной, свёклой и сметаной</td>
+                        <td>320</td>
+                    </tr>
+                    <tr>
+                        <td>Куриная грудка на гриле</td>
+                        <td>С овощами и соусом песто</td>
+                        <td>390</td>
+                    </tr>
+                    <tr>
+                        <td>Паста карбонара</td>
+                        <td>С беконом и сыром пармезан</td>
+                        <td>410</td>
+                    </tr>
+                    <tr>
+                        <td>Греческий салат</td>
+                        <td>С фетой, оливками и огурцами</td>
+                        <td>280</td>
+                    </tr>
+                    <tr>
+                        <td>Ризотто с грибами</td>
+                        <td>С шампиньонами и пармезаном</td>
+                        <td>360</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
     </main>
-    <footer>
-        &copy Гнибеда А.Ю.
+    <footer id="contacts" aria-label="Контакты">
+        <p>Телефон: <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+        <p>Email: <a href="mailto:info@lunch-delivery.ru">info@lunch-delivery.ru</a></p>
+        <p>Москва, ул. Пресненская набережная, 10</p>
+        <p><a href="#top">Наверх ↑</a></p>
     </footer>
 </body>
 
